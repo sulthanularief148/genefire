@@ -1,5 +1,7 @@
 # GENEFIRE 3D Product Experience
 
+**Live:** [genefire.vercel.app](https://genefire.vercel.app)
+
 An Arabic-first, bilingual WebGL marketing site for GENEFIRE aerosol fire suppression systems, built with Next.js 16, React Three Fiber and GSAP ScrollTrigger.
 
 ## Overview
